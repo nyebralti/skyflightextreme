@@ -1,6 +1,6 @@
 {
   "isim": "Sky Flight Extreme",
   "aciklama": "Sky Flight Extreme, online olarak uçak sürebileceğiniz, savaşabileceğiniz bir web oyundur.",
-  "gorunurluluk": false,
+  "gorunurluluk": true,
   "game": true
 }
